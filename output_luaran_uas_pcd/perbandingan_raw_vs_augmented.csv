@@ -1,0 +1,5 @@
+Model,Skenario_Latih,Akurasi,F1_Macro
+SVM (Ciri PCD),Raw-Only (1281 asli),0.6219,0.6066
+SVM (Ciri PCD),+Augmented Train-Only (1391 total),0.6219,0.6091
+MobileNetV2 + SVM Head,Raw-Only (1281 asli),0.8625,0.8441
+MobileNetV2 + SVM Head,+Augmented Train-Only (1391 total),0.8688,0.8604

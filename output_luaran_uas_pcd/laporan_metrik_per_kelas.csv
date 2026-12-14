@@ -1,0 +1,21 @@
+Model,Kelas,Precision,Recall,F1_Score,Support
+SVM (Ciri PCD),01_botol_minuman,0.6087,0.4516,0.5185,31
+SVM (Ciri PCD),02_gelas_cup,0.46,0.6216,0.5287,37
+SVM (Ciri PCD),03_kantong_kresek,0.6364,0.56,0.5957,25
+SVM (Ciri PCD),04_bungkus_snack,0.4651,0.5714,0.5128,35
+SVM (Ciri PCD),05_sachet_kemasan,0.5814,0.6098,0.5952,41
+SVM (Ciri PCD),06_styrofoam,0.8333,0.8537,0.8434,41
+SVM (Ciri PCD),07_sedotan_plastik,0.68,0.5484,0.6071,31
+SVM (Ciri PCD),08_tutup_botol,0.7812,0.7143,0.7463,35
+SVM (Ciri PCD),09_sendok_garpu,0.6562,0.6774,0.6667,31
+SVM (Ciri PCD),10_botol_deterjen_sabun,0.625,0.3846,0.4762,13
+MobileNetV2 + SVM Head,01_botol_minuman,0.8387,0.8387,0.8387,31
+MobileNetV2 + SVM Head,02_gelas_cup,0.8462,0.8919,0.8684,37
+MobileNetV2 + SVM Head,03_kantong_kresek,0.8621,1.0,0.9259,25
+MobileNetV2 + SVM Head,04_bungkus_snack,0.7,0.6,0.6462,35
+MobileNetV2 + SVM Head,05_sachet_kemasan,0.7143,0.8537,0.7778,41
+MobileNetV2 + SVM Head,06_styrofoam,0.9268,0.9268,0.9268,41
+MobileNetV2 + SVM Head,07_sedotan_plastik,0.9677,0.9677,0.9677,31
+MobileNetV2 + SVM Head,08_tutup_botol,1.0,0.9714,0.9855,35
+MobileNetV2 + SVM Head,09_sendok_garpu,1.0,0.9355,0.9667,31
+MobileNetV2 + SVM Head,10_botol_deterjen_sabun,1.0,0.5385,0.7,13

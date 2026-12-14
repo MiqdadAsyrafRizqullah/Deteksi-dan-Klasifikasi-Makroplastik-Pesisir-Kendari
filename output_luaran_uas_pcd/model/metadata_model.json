@@ -1,0 +1,36 @@
+{
+  "sumber_kelas": [
+    "Dataset Sampah Plastik"
+  ],
+  "jumlah_asli": 1601,
+  "jumlah_augmented": 110,
+  "jumlah_train": 1391,
+  "jumlah_test": 320,
+  "jumlah_kelas": 10,
+  "kelas": [
+    "01_botol_minuman",
+    "02_gelas_cup",
+    "03_kantong_kresek",
+    "04_bungkus_snack",
+    "05_sachet_kemasan",
+    "06_styrofoam",
+    "07_sedotan_plastik",
+    "08_tutup_botol",
+    "09_sendok_garpu",
+    "10_botol_deterjen_sabun"
+  ],
+  "cnn_tersedia": true,
+  "gabung_botol": false,
+  "filter_c2pa": false,
+  "svm_best_params": {
+    "C": 10,
+    "gamma": "scale",
+    "kernel": "rbf"
+  },
+  "versi_pustaka": {
+    "opencv": "4.14.0",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "skimage": "0.25.2"
+  }
+}

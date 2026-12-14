@@ -1,0 +1,10 @@
+Filter,Ukuran_Kernel,PSNR (dB),SSIM
+Gaussian Blur,5x5,23.0,0.7995
+Median Filter,5x5,20.882,0.678
+Bilateral Filter,d=5,27.515,0.8993
+Gaussian Blur,9x9,20.192,0.6421
+Median Filter,9x9,17.909,0.4267
+Bilateral Filter,d=9,27.088,0.8863
+Gaussian Blur,13x13,18.731,0.5145
+Median Filter,13x13,16.534,0.2851
+Bilateral Filter,d=13,26.646,0.8733

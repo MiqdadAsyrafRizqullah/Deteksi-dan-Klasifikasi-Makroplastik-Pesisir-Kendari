@@ -1,0 +1,6 @@
+Kombinasi_Ciri,Jumlah_Fitur,Akurasi_SVM,F1_Macro_SVM
+1. Warna Saja (HSV+LAB),40,0.5344,0.5173
+2. Tekstur Saja (GLCM+LBP+Edge),24,0.4344,0.4256
+3. Bentuk Saja (Geometri),7,0.3875,0.3943
+4. Warna + Tekstur,64,0.6,0.5852
+5. Gabungan Semua (Warna+Tekstur+Bentuk),71,0.6219,0.6091
