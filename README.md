@@ -64,6 +64,25 @@ Aplikasi web interaktif (**Streamlit**) dan repositori kode untuk Proyek Akhir (
 
 ---
 
+## ⚠️ Kekurangan, Kelemahan, & Batasan Sistem
+Evaluasi jujur terhadap kondisi aktual sistem pada rilis UAS saat ini:
+1. **Plastik Bening pada Latar Terang atau Pasir Basah:** Gelas plastik bening (`02_gelas_cup`) dan botol transparan di atas pasir basah, kerikil, atau serasah pantai memiliki selisih krominansi `HSV-LAB` yang rendah sehingga *mask* segmentasi rentan terpecah atau ikut menangkap serasah terang/bayangan (contohnya deteksi komponen kecil berkeyakinan rendah di sudut atas sampel `AhaConvert_IMG_0916.jpg`).
+2. **Kemasan Fleksibel Visual Mirip & Hilangnya Skala:** Pasangan `04_bungkus_snack` (`F1 = 0,6462`) dan `05_sachet_kemasan` (`F1 = 0,7778`) masih tertukar `15×` karena corak kemasan sama-sama mengilap serta hilangnya informasi ukuran fisik relatif saat citra di-*resize* ke `224×224 px`.
+3. **Sampel Asli Kelas Minoritas Terbatas:** Kelas `10_botol_deterjen_sabun` baru memiliki `65` foto asli (`13` citra pada set uji asli; `85` lainnya berupa augmentasi *train-only*), sehingga `4` dari `13` foto uji masih terklasifikasi sebagai `01_botol_minuman` karena kemiripan siluet botol.
+4. **Cakupan Mode `1 Foto = 1 Item` & Satuan Piksel (`%`):** Sistem dibangun mengikuti skema klasifikasi (`≥ 150` citra/kelas). Segmentasi klasik `CCL` + `Watershed` belum dirancang untuk foto *wide-angle* dengan tumpukan sampah rapat/bertindihan kompleks (yang membutuhkan detektor *bounding-box* + metrik `IoU`/`mAP`). Selain itu, metrik `Tutupan (%)` masih menghitung proporsi piksel terhadap *frame*, belum luas fisik absolut (`cm²`).
+5. **Penggunaan `35` Citra Ber-Metadata C2PA:** Terdapat `35` citra asli ber-metadata `C2PA` hasil pemisahan 2 objek bertumpuk yang tetap dipakai (`FILTER_C2PA = False`) dan dicatat terbuka sebagai batasan akuisisi.
+
+---
+
+## 🔭 Rencana Pengembangan Selanjutnya
+*(Keempat poin berikut merupakan saran penelitian lanjutan dan **belum** diterapkan pada versi UAS saat ini)*:
+1. **Ekspansi Data Asli Lapangan:** Memperbanyak foto asli `10_botol_deterjen_sabun` serta variasi kondisi pencahayaan silau ekstrem dan latar pantai basah agar model tidak bertumpu pada augmentasi.
+2. **Segmentasi Berbasis Deep Learning & Fitur Skala:** Menguji model segmentasi semantik/tepi modern (*deep-edge* / U-Net) untuk plastik transparan serta menyertakan rasio ukuran fisik agar kemasan *snack* dan *sachet* lebih mudah dibedakan.
+3. **Detektor Multi-Objek Bertumpuk (`YOLO`):** Menyusun anotasi *bounding-box* untuk melatih detektor objek modern (seperti YOLO) guna menangani tumpukan sampah rapat dengan evaluasi standar `IoU`/`mAP`.
+4. **Kalibrasi Luas Fisik (`cm²`):** Menambahkan objek/kartu acuan skala di lokasi survei sehingga proporsi piksel `Tutupan (%)` dapat dikonversi menjadi luas area nyata (`cm²`).
+
+---
+
 ## 💻 Fitur Aplikasi Web Streamlit (`PilahPesisir`)
 1. **Tab 1 — Deteksi & Pilah Sampah:** Uji foto baru via unggah berkas, kamera langsung, atau 11 foto sampel siap uji (`samples/`). Mendukung **Mode Utama (`1 Foto = 1 Item`, 86,88%)** dan **Mode Opsional (`Multi-Objek CCL`)**, kode polimer (`PET/PP/HDPE`), saran pemilahan, serta ekspor hasil PNG/CSV.
 2. **Tab 2 — Lab Eksperimen 4-Tahap PCD:** Mengubah parameter `CLAHE`, kernel filter, segmentasi `HSV-LAB`, morfologi `Opening/Closing`, `Canny`, dan `Watershed` secara langsung untuk demonstrasi T1–T3.
