@@ -17,6 +17,7 @@ Aplikasi web interaktif (**Streamlit**) dan repositori kode untuk Proyek Akhir (
 - **Notebook Eksperimen (Google Colab):** [Buka Notebook `K01_PCD_UAS_Makroplastik_Kendari.ipynb` di Google Colab](https://colab.research.google.com/drive/1400mF5TTj--e9jGMPc_ZNFFDNO_QPkM7?usp=sharing)
 - **Sumber Dataset Asli (Google Drive):** [Folder `Dataset Sampah Plastik` (Google Drive)](https://drive.google.com/drive/folders/17OKWHuv89RfRYp7hfO3f2rz6R6E8sll_)
 - **Repositori GitHub:** [MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari](https://github.com/MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari)
+- **Daftar Rujukan Ilmiah (19 Referensi + DOI):** [`REFERENSI.md`](https://github.com/MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari/blob/main/REFERENSI.md)
 
 ---
 
@@ -133,6 +134,7 @@ streamlit run app.py
 │   └── ringkasan_laporan_d1.md   # Ringkasan angka otomatis hasil eksekusi Colab
 ├── samples/                      # 11 citra sampel lapangan terkompresi siap uji di web
 ├── .gitignore
+├── REFERENSI.md                  # 19 daftar rujukan ilmiah terverifikasi beserta link DOI aktif
 └── README.md
 ```
 
