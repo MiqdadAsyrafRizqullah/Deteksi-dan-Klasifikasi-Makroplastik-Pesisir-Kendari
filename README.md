@@ -13,6 +13,7 @@ Aplikasi web interaktif (**Streamlit**) dan repositori kode untuk Proyek Akhir (
   2. **Diva Pratiwi Sarmudin** (`E1E124031`)
   3. **Annisa Nurul Faizah** (`E1E124057`)
 - **Dosen Pengampu:** Prof. Dr. Ir. Laode Muhammad Golok Jaya, S.T., M.T.; Rizal Adi Saputra, S.T., M.Kom.
+- **Aplikasi Web Live (Streamlit Cloud):** [Buka Aplikasi `PilahPesisir Kendari` (`k01-deteksi-dan-klasifikasi-makroplastik-pesisir-kendari.streamlit.app`)](https://k01-deteksi-dan-klasifikasi-makroplastik-pesisir-kendari.streamlit.app)
 - **Notebook Eksperimen (Google Colab):** [Buka Notebook `K01_PCD_UAS_Makroplastik_Kendari.ipynb` di Google Colab](https://colab.research.google.com/drive/1400mF5TTj--e9jGMPc_ZNFFDNO_QPkM7?usp=sharing)
 - **Sumber Dataset Asli (Google Drive):** [Folder `Dataset Sampah Plastik` (Google Drive)](https://drive.google.com/drive/folders/17OKWHuv89RfRYp7hfO3f2rz6R6E8sll_)
 - **Repositori GitHub:** [MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari](https://github.com/MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari)
@@ -93,7 +94,11 @@ Evaluasi jujur terhadap kondisi aktual sistem pada rilis UAS saat ini:
 
 ## 🚀 Cara Menjalankan
 
-### 1. Menjalankan Web Streamlit Secara Lokal
+### 1. Akses Langsung Web Live (Tanpa Instalasi)
+Buka tautan berikut dari browser laptop maupun ponsel untuk langsung menguji citra baru:
+- **Live App:** https://k01-deteksi-dan-klasifikasi-makroplastik-pesisir-kendari.streamlit.app
+
+### 2. Menjalankan Web Streamlit Secara Lokal
 Pastikan Python 3.11 atau 3.12 sudah terpasang:
 ```bash
 git clone https://github.com/MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari.git
@@ -102,13 +107,13 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-### 2. Deploy ke Streamlit Community Cloud (`share.streamlit.io`)
+### 3. Deploy ke Streamlit Community Cloud (`share.streamlit.io`)
 1. Masuk ke [share.streamlit.io](https://share.streamlit.io) dengan akun GitHub.
 2. Klik **Create app** → **Deploy a public app from GitHub**.
-3. Pilih repository `MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari`, branch `main`, dan **Main file path** = `app.py`.
+3. Pilih repository `MiqdadAsyrafRizqullah/Deteksi-dan-Klasifikasi-Makroplastik-Pesisir-Kendari`, branch `main`, dan **Main file path** = `app.py` (Python **3.12** di *Advanced settings*).
 4. Klik **Deploy**.
 
-### 3. Menjalankan Notebook Pelatihan di Google Colab
+### 4. Menjalankan Notebook Pelatihan di Google Colab
 1. Buka tautan [Google Colab Kelompok 1](https://colab.research.google.com/drive/1400mF5TTj--e9jGMPc_ZNFFDNO_QPkM7?usp=sharing).
 2. Tambahkan pintasan folder [Dataset Sampah Plastik](https://drive.google.com/drive/folders/17OKWHuv89RfRYp7hfO3f2rz6R6E8sll_) ke **MyDrive**.
 3. Aktifkan GPU (**Runtime → Change runtime type → T4 GPU**) lalu jalankan **Runtime → Run all**.
